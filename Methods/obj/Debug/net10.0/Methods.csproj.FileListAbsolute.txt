@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\bin\Debug\net10.0\Methods.exe
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\bin\Debug\net10.0\Methods.deps.json
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\bin\Debug\net10.0\Methods.runtimeconfig.json
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\bin\Debug\net10.0\Methods.dll
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\bin\Debug\net10.0\Methods.pdb
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.dll
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\refint\Methods.dll
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.pdb
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\Methods.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\Code Academy\Methods\Methods\obj\Debug\net10.0\ref\Methods.dll
