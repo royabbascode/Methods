@@ -182,6 +182,124 @@ decimal CalculateGroupTotal(int[] ages)
 
 
 
+#region task6
+
+//Metod ən azı bir elementi olan int[] massivini qəbul etsin.Elementlərin cəmini onların
+//sayına bölərək ədədi ortanı hesablasın. Məsələn, [2, 3] üçün nəticə 2.5 olsun.
+
+// void variantı. PrintAverage ədədi ortanı ekrana yazsın.
+
+void PrintAverage(int[] numbers)
+{
+    double total = 0;
+
+    foreach (int number in numbers)
+    {
+        total += number;
+    }
+
+    Console.WriteLine($"Ededi orta: {total / numbers.Length}");
+}
+
+// return variantı. CalculateAverage ədədi ortanı double olaraq qaytarsın.
+
+double CalculateAverage(int[] numbers)
+{
+    double total = 0;
+
+    foreach (int number in numbers)
+    {
+        total += number;
+    }
+
+    return total / numbers.Length;
+}
+
+#endregion
+
+
+
+#region task7
+
+//Metod int[] massivi qəbul etsin. Nəticədə hər mənfi ədədin yerində 0 olsun. Məsələn, [-3,
+//5, -1, 2] üçün nəticə [0, 5, 0, 2] olsun.
+
+// void variantı. PrintWithNegativesReplaced nəticəni bir sətirdə ekrana yazsın.
+
+void PrintWithNegativesReplaced(int[] numbers)
+{
+    foreach (int number in numbers)
+    {
+        if (number < 0)
+        {
+            Console.Write("0 ");
+        }
+        else
+        {
+            Console.Write(number + " ");
+        }
+    }
+}
+
+// return variantı. ReplaceNegativesWithZero nəticəni yeni int[] massivi kimi
+//qaytarsın.
+
+int[] ReplaceNegativesWithZero(int[] numbers)
+{
+    int[] result = new int[numbers.Length];
+
+    for (int i = 0; i < numbers.Length; i++)
+    {
+        if (numbers[i] < 0)
+        {
+            result[i] = 0;
+        }
+        else
+        {
+            result[i] = numbers[i];
+        }
+    }
+
+    return result;
+}
+
+#endregion
+
+
+
+#region task8
+
+//Metod ən azı iki günün temperaturunu saxlayan int[] massivi qəbul etsin. İkinci gündən
+//başlayaraq hər günün temperaturundan əvvəlki günün temperaturunu çıxsın. Məsələn, [18,
+//21, 19, 19] üçün nəticə [3, -2, 0] olsun.
+
+// void variantı. PrintTemperatureChanges fərqləri bir sətirdə ekrana yazsın.
+
+void PrintTemperatureChanges(int[] temperatures)
+{
+    for (int i = 1; i < temperatures.Length; i++)
+    {
+        Console.Write((temperatures[i] - temperatures[i - 1]) + " ");
+    }
+}
+
+// return variantı. GetTemperatureChanges
+
+int[] GetTemperatureChanges(int[] temperatures)
+{
+    int[] result = new int[temperatures.Length - 1];
+
+    for (int i = 1; i < temperatures.Length; i++)
+    {
+        result[i - 1] = temperatures[i] - temperatures[i - 1];
+    }
+
+    return result;
+}
+
+#endregion
+
+
 
 
 bool isRunning = true;
@@ -194,6 +312,9 @@ while (isRunning)
     Console.WriteLine("3. Task 3 - Savings Plan");
     Console.WriteLine("4. Task 4 - Password Check");
     Console.WriteLine("5. Task 5 - Ticket Price");
+    Console.WriteLine("6. Task 6 - Calculate Average");
+    Console.WriteLine("7. Task 7 - Replace Negatives");
+    Console.WriteLine("8. Task 8 - Temperature Changes");
     Console.WriteLine("0. Exit");
     Console.WriteLine("================================");
 
@@ -272,6 +393,71 @@ while (isRunning)
             }
 
             PrintReceipt(ages);
+            break;
+
+        case 6:
+            Console.WriteLine("\n--- TASK 6 ---");
+
+            Console.Write("Massivin element sayini daxil edin: ");
+            int size = int.Parse(Console.ReadLine());
+
+            int[] numbers = new int[size];
+
+            for (int i = 0; i < numbers.Length; i++)
+            {
+                Console.Write($"{i + 1}-ci elementi daxil edin: ");
+                numbers[i] = int.Parse(Console.ReadLine());
+            }
+
+            Console.Write("PrintAverage: ");
+            PrintAverage(numbers);
+
+            Console.WriteLine("CalculateAverage: " + CalculateAverage(numbers));
+
+            break;
+
+
+        case 7:
+            Console.WriteLine("\n--- TASK 7 ---");
+
+            Console.Write("Massivin element sayini daxil edin: ");
+            int length = int.Parse(Console.ReadLine());
+
+            int[] nums = new int[length];
+
+            for (int i = 0; i < nums.Length; i++)
+            {
+                Console.Write($"{i + 1}-ci elementi daxil edin: ");
+                nums[i] = int.Parse(Console.ReadLine());
+            }
+
+            Console.Write("PrintWithNegativesReplaced: ");
+            PrintWithNegativesReplaced(nums);
+
+            Console.WriteLine("\nReplaceNegativesWithZero: " + string.Join(", ", ReplaceNegativesWithZero(nums)));
+
+            break;
+
+
+        case 8:
+            Console.WriteLine("\n--- TASK 8 ---");
+
+            Console.Write("Gunlerin sayini daxil edin: ");
+            int daysCount = int.Parse(Console.ReadLine());
+
+            int[] temperatures = new int[daysCount];
+
+            for (int i = 0; i < temperatures.Length; i++)
+            {
+                Console.Write($"{i + 1}-ci gunun temperaturunu daxil edin: ");
+                temperatures[i] = int.Parse(Console.ReadLine());
+            }
+
+            Console.Write("PrintTemperatureChanges: ");
+            PrintTemperatureChanges(temperatures);
+
+            Console.WriteLine("\nGetTemperatureChanges: " + string.Join(", ", GetTemperatureChanges(temperatures)));
+
             break;
 
         case 0:
